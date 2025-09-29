@@ -1,0 +1,18 @@
+body {
+    font-family: sans-serif;
+    background-color:#f0f0f0; /*Warna latar belakang abu-abu muda*/
+    color:#333;/* warna teks abu-abu gelap*/
+}
+h1 {
+    color: blue;/*warna judul biru */
+    text-align: center; /* teks judul rata tengah */
+
+}
+ p  { font-size: 16x; /* ukuran font paragraf 18x */
+       line-height: 1.5; /* jarak antar baris teks */
+    
+}
+ ul {
+    list-style-type: square; /* jenis bullet list kotak */
+
+ }
